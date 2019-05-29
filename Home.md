@@ -4,7 +4,7 @@
 The pipeline expects seperate files for forward and reverse reads.
 Files should be named with the following pattern: [Prefix]\_[Condition]\_[Timepoint]\_[Replicate]\_[Suffix] 
 Files should end with the forward or reverse read suffix (ex. R1_fastq.gz)
-Differential expression is base don the [Condition] field.  
+Differential expression is based on the [Condition] field.  
 2. Transcriptome fasta file
 FASTA format file which contains the transcriptome that the RNAseq reads are derived from.
 3. Compare list.
