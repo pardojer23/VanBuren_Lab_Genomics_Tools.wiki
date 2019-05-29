@@ -2,7 +2,7 @@
 ## Inputs
 1. Folder containing fastq files with paired end cDNA sequences. 
 The pipeline expects seperate files for forward and reverse reads.
-Files should be named with the following pattern: [Prefix]_[Condition]_[Timepoint]_[Replicate]_[Suffix] 
+Files should be named with the following pattern: [Prefix]\_[Condition]\_[Timepoint]\_[Replicate]\_[Suffix] 
 Files should end with the forward or reverse read suffix (ex. R1_fastq.gz)
 Differential expression is base don the [Condition] field.  
 2. Transcriptome fasta file
